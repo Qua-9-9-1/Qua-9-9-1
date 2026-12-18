@@ -36,16 +36,6 @@
   </a>
 </p>
 
-### `> cat /dev/led_matrix`
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-light.svg" />
-    <img src="./assets/contrib-dark.svg" width="100%" alt="Contributions on a LED matrix" />
-  </picture>
-</p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
